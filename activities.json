@@ -1,0 +1,30 @@
+{
+    "activities": [
+        {
+            "name": "C:\\Users\\user\\PycharmProjects\\projetoplu\\.venv\\Scripts\\python.exe",
+            "time_entries": [
+                {
+                    "days": 0,
+                    "end_time": "2025-09-17 10:00:45",
+                    "hours": 0,
+                    "minutes": 0,
+                    "seconds": 14,
+                    "start_time": "2025-09-17 10:00:31"
+                }
+            ]
+        },
+        {
+            "name": "S\u00fcre Bilgisi",
+            "time_entries": [
+                {
+                    "days": 0,
+                    "end_time": "2025-09-17 10:00:47",
+                    "hours": 0,
+                    "minutes": 0,
+                    "seconds": 2,
+                    "start_time": "2025-09-17 10:00:45"
+                }
+            ]
+        }
+    ]
+}
